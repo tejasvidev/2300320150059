@@ -1,0 +1,15 @@
+{
+    "email": "tejasvi.23b0151030@abes.ac.in",
+    "name": "tejasvi_dev",
+    "rollNo": "2300320150059",
+    "accessCode": "cXuqht",
+    "clientID": "f45e86a4-4a0a-4126-b88e-6c8a915d566a",
+    "clientSecret": "jVnzBwDejHTDNrtd"
+}
+
+
+{
+    "token_type": "Bearer",
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiJ0ZWphc3ZpLjIzYjAxNTEwMzBAYWJlcy5hYy5pbiIsImV4cCI6MTc4MDk4NTc2OCwiaWF0IjoxNzgwOTg0ODY4LCJpc3MiOiJBZmZvcmQgTWVkaWNhbCBUZWNobm9sb2dpZXMgUHJpdmF0ZSBMaW1pdGVkIiwianRpIjoiOTMwYWIzODMtMWJhZS00MTY1LWIzOTUtY2Y3NTg4NmJmM2FjIiwibG9jYWxlIjoiZW4tSU4iLCJuYW1lIjoidGVqYXN2aV9kZXYiLCJzdWIiOiJmNDVlODZhNC00YTBhLTQxMjYtYjg4ZS02YzhhOTE1ZDU2NmEifSwiZW1haWwiOiJ0ZWphc3ZpLjIzYjAxNTEwMzBAYWJlcy5hYy5pbiIsIm5hbWUiOiJ0ZWphc3ZpX2RldiIsInJvbGxObyI6IjIzMDAzMjAxNTAwNTkiLCJhY2Nlc3NDb2RlIjoiY1h1cWh0IiwiY2xpZW50SUQiOiJmNDVlODZhNC00YTBhLTQxMjYtYjg4ZS02YzhhOTE1ZDU2NmEiLCJjbGllbnRTZWNyZXQiOiJqVm56QndEZWpIVEROcnRkIn0.m3LlpMc4USMnhtFJf1j64o6V-ajhpv9k7pMj-YmY41c",
+    "expires_in": 1780985768
+}
